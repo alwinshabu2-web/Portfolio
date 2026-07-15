@@ -82,8 +82,8 @@ export default function Projects() {
   const [error, setError] = useState<string | null>(null)
   const [selected, setSelected] = useState<Project | null>(null)
 
-  const ref = useRef(null)
-  const inView = useInView(ref as React.RefObject<Element>, { once: true, margin: '-60px' })
+  const ref = useRef<HTMLDivElement>(null)
+  const inView = useInView(ref, { once: true, margin: '-60px' })
 
   useEffect(() => {
     fetchProjects()
@@ -98,7 +98,7 @@ export default function Projects() {
         <SectionTitle
           label="// projects"
           title="Things I've built"
-          subtitle="A selection of projects across ML systems, full-stack apps, and everything in between."
+          subtitle="A selection of projects focusing on data analysis, visualization platforms, databases, and analytical pipelines."
         />
 
         {loading && (

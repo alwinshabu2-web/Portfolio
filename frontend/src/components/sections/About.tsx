@@ -2,29 +2,29 @@ import { motion } from 'framer-motion'
 import { useInView } from 'framer-motion'
 import { useRef } from 'react'
 import { fadeSlideUp, fadeSlideLeft, staggerContainer } from '@/lib/motion'
-import { Brain, Code2, Users } from 'lucide-react'
+import { BarChart3, Database, LineChart } from 'lucide-react'
 
 const HIGHLIGHTS = [
   {
-    icon: <Brain size={22} />,
-    title: 'AI / ML',
-    desc: 'Building intelligent systems — from fine-tuning transformers to deploying models on the edge.',
+    icon: <BarChart3 size={22} />,
+    title: 'Data Analysis & Viz',
+    desc: 'Extracting actionable insights from complex datasets and presenting them using Python, SQL, and interactive dashboards.',
   },
   {
-    icon: <Code2 size={22} />,
-    title: 'Full-Stack Dev',
-    desc: 'End-to-end engineering: FastAPI backends, React frontends, and everything in between.',
+    icon: <Database size={22} />,
+    title: 'Data Pipelines & ETL',
+    desc: 'Designing robust data pipelines, cleaning raw data, and optimizing queries in Java, C, and PostgreSQL/SQLite.',
   },
   {
-    icon: <Users size={22} />,
-    title: 'Workshop Facilitator',
-    desc: 'Designed and led 10+ technical workshops for 50–120 students each, on ML and software engineering.',
+    icon: <LineChart size={22} />,
+    title: 'Statistical Modeling',
+    desc: 'Applying statistical techniques, regression modeling, and cohort studies to support metrics-driven decision making.',
   },
 ]
 
 export default function About() {
-  const ref = useRef(null)
-  const inView = useInView(ref as React.RefObject<Element>, { once: true, margin: '-80px' })
+  const ref = useRef<HTMLDivElement>(null)
+  const inView = useInView(ref, { once: true, margin: '-80px' })
 
   return (
     <section id="about" className="relative z-10 section-padding">
@@ -39,23 +39,23 @@ export default function About() {
           >
             <p className="section-label">About Me</p>
             <h2 className="section-heading mb-6">
-              Building at the intersection of{' '}
-              <span className="gradient-text italic">intelligence</span> and craft.
+              Translating complex datasets into{' '}
+              <span className="gradient-text italic">actionable</span> insights.
             </h2>
             <div className="space-y-4 text-[var(--fg-muted)] leading-relaxed text-lg">
               <p>
-                I'm a Computer Engineering student passionate about making machines smarter and
-                software more human. My work spans research-level ML (transformer fine-tuning, vector
-                search, on-device inference) and production full-stack systems.
+                I'm a Computer Engineering student specializing in Data Analytics. I love diving into
+                messy datasets to uncover hidden trends, tell compelling stories through visualizations,
+                and build robust data-handling databases.
               </p>
               <p>
-                Beyond building, I teach — I've designed curriculum and facilitated workshops that
-                have introduced hundreds of students to PyTorch, LLMs, and modern web development.
-                Teaching sharpens my own understanding as much as it helps others.
+                My technical skill set spans the entire data lifecycle: from clean ingestion and ETL 
+                pipelines using Python, Java, and C, to querying relational databases with SQL and 
+                visualizing trends in dashboards.
               </p>
               <p>
-                I'm looking for opportunities where I can contribute meaningfully to AI/ML products,
-                ship reliable software, and keep learning from great engineers.
+                I'm looking for opportunities to leverage statistical modeling, data analysis, 
+                and ETL design to help teams make confident, data-driven decisions.
               </p>
             </div>
           </motion.div>
